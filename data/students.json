@@ -1,0 +1,197 @@
+{
+  "config": {
+    "school_name": "Sunrise Academy",
+    "academic_year": "2025-2026",
+    "semester": "First Terminal",
+    "max_marks_per_subject": 100.0,
+    "pass_mark_per_subject": 40.0,
+    "min_overall_percentage": 40.0,
+    "subjects": [
+      "Mathematics",
+      "Science",
+      "English",
+      "Computer Science",
+      "Social Studies"
+    ],
+    "grade_scale": [
+      {
+        "grade": "A+",
+        "min_pct": 90.0,
+        "remark": "Outstanding Performance"
+      },
+      {
+        "grade": "A",
+        "min_pct": 80.0,
+        "remark": "Excellent Work"
+      },
+      {
+        "grade": "B",
+        "min_pct": 70.0,
+        "remark": "Very Good"
+      },
+      {
+        "grade": "C",
+        "min_pct": 60.0,
+        "remark": "Good / Satisfactory"
+      },
+      {
+        "grade": "D",
+        "min_pct": 40.0,
+        "remark": "Pass - Needs Effort"
+      },
+      {
+        "grade": "F",
+        "min_pct": 0.0,
+        "remark": "Fail - Needs Improvement"
+      }
+    ],
+    "theme": "light",
+    "last_updated": "2026-12-11 02:52 PM"
+  },
+  "students": [
+    {
+      "roll_no": "101",
+      "name": "Aarav Sharma",
+      "class_name": "Class 10-A",
+      "marks": {
+        "Mathematics": 94.0,
+        "Science": 91.0,
+        "English": 88.0,
+        "Computer Science": 97.0,
+        "Social Studies": 85.0
+      }
+    },
+    {
+      "roll_no": "102",
+      "name": "Priya Patel",
+      "class_name": "Class 10-A",
+      "marks": {
+        "Mathematics": 86.0,
+        "Science": 89.0,
+        "English": 92.0,
+        "Computer Science": 84.0,
+        "Social Studies": 90.0
+      }
+    },
+    {
+      "roll_no": "103",
+      "name": "Rohan Verma",
+      "class_name": "Class 10-A",
+      "marks": {
+        "Mathematics": 58.0,
+        "Science": 64.0,
+        "English": 71.0,
+        "Computer Science": 75.0,
+        "Social Studies": 66.0
+      }
+    },
+    {
+      "roll_no": "104",
+      "name": "Ananya Iyer",
+      "class_name": "Class 10-A",
+      "marks": {
+        "Mathematics": 78.0,
+        "Science": 82.0,
+        "English": 85.0,
+        "Computer Science": 80.0,
+        "Social Studies": 76.0
+      }
+    },
+    {
+      "roll_no": "105",
+      "name": "Kabir Mehta",
+      "class_name": "Class 10-B",
+      "marks": {
+        "Mathematics": 34.0,
+        "Science": 48.0,
+        "English": 56.0,
+        "Computer Science": 62.0,
+        "Social Studies": 51.0
+      }
+    },
+    {
+      "roll_no": "106",
+      "name": "Sneha Nair",
+      "class_name": "Class 10-B",
+      "marks": {
+        "Mathematics": 91.0,
+        "Science": 95.0,
+        "English": 89.0,
+        "Computer Science": 94.0,
+        "Social Studies": 92.0
+      }
+    },
+    {
+      "roll_no": "107",
+      "name": "Vikram Singh",
+      "class_name": "Class 10-B",
+      "marks": {
+        "Mathematics": 67.0,
+        "Science": 61.0,
+        "English": 64.0,
+        "Computer Science": 72.0,
+        "Social Studies": 59.0
+      }
+    },
+    {
+      "roll_no": "108",
+      "name": "Meera Reddy",
+      "class_name": "Class 10-B",
+      "marks": {
+        "Mathematics": 73.0,
+        "Science": 77.0,
+        "English": 81.0,
+        "Computer Science": 79.0,
+        "Social Studies": 74.0
+      }
+    },
+    {
+      "roll_no": "109",
+      "name": "Devansh Joshi",
+      "class_name": "Class 10-C",
+      "marks": {
+        "Mathematics": 44.0,
+        "Science": 36.0,
+        "English": 49.0,
+        "Computer Science": 54.0,
+        "Social Studies": 42.0
+      }
+    },
+    {
+      "roll_no": "110",
+      "name": "Ishita Gupta",
+      "class_name": "Class 10-C",
+      "marks": {
+        "Mathematics": 84.0,
+        "Science": 86.0,
+        "English": 88.0,
+        "Computer Science": 91.0,
+        "Social Studies": 82.0
+      }
+    },
+    {
+      "roll_no": "111",
+      "name": "Arjun Malhotra",
+      "class_name": "Class 10-C",
+      "marks": {
+        "Mathematics": 55.0,
+        "Science": 59.0,
+        "English": 63.0,
+        "Computer Science": 68.0,
+        "Social Studies": 57.0
+      }
+    },
+    {
+      "roll_no": "112",
+      "name": "Diya Kulkarni",
+      "class_name": "Class 10-C",
+      "marks": {
+        "Mathematics": 79.0,
+        "Science": 74.0,
+        "English": 77.0,
+        "Computer Science": 83.0,
+        "Social Studies": 75.0
+      }
+    }
+  ]
+}
